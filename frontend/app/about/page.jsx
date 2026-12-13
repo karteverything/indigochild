@@ -70,15 +70,12 @@ export default function About() {
                     <h3>Technical Skills</h3>
 
                     <ul>
-                        <li>
-                            Languages and Frameworks: <br />
-                            [ HTML | CSS | JavaScript | Python | ReactJS | FastAPI ]
-                        </li>
-                        <li>Systems Analysis and Design</li>
-                        <li>Git & GitHub workflows</li>
-                        <li>Database Management, Systems, and Design</li>
-                        <li>Basic Computer Troubleshooting</li>
-                        <li>Network Architecture and Security</li>
+                        <li>Programming Languages: HTML, CSS, JavaScript, Python.</li>
+                        <li>Web Development: React.js, FastAPI, REST API Development.</li>
+                        <li>Database Management: PostgreSQL, Supabase, Database Design, SQL.</li>
+                        <li>Systems Analysis & Design: Requirements Analysis, System Modelling, Software Design.</li>
+                        <li>Development Tools: Git, GitHub, VS Code, Linux.</li>
+                        <li>Cybersecurity & Networking: API Security, Vulnerability Assessment, Network Architecture, Risk Analysis.</li>
                     </ul>
                 </div>
 
