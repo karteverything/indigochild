@@ -189,17 +189,13 @@ export default function About() {
                                     digital presence to the Shalati Vimbela initiative.
                                 </p>
 
-                                <small className="project-technologies">
-                                    Web Development
-                                </small>
-
                                 <div className="project-links">
                                     <a
                                         href="https://shalati-vimbela.vercel.app/"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        View Project ↗
+                                        View Project
                                     </a>
                                 </div>
                             </div>
@@ -221,14 +217,9 @@ export default function About() {
                                 <h3>3rd Dynamic Snaps</h3>
 
                                 <p>
-                                    A dynamic photography-focused web project created
-                                    to showcase visual content through a modern web
-                                    experience.
+                                    A photography-focused web project created
+                                    to showcase visual content.
                                 </p>
-
-                                <small className="project-technologies">
-                                    Web Development · Photography
-                                </small>
 
                                 <div className="project-links">
                                     <a
@@ -236,7 +227,7 @@ export default function About() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        View Project ↗
+                                        View Project
                                     </a>
                                 </div>
                             </div>
