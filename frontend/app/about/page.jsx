@@ -144,8 +144,7 @@ export default function About() {
                     <h3>Experience</h3>
 
                     <p>
-                        <strong>Cyber Security Intern</strong> <br />
-                        Future Interns <br />
+                        <strong>Cyber Security Intern</strong> - Future Interns <br />
                         June 2026 - July 2026
                     </p>
 
