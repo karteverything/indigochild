@@ -38,7 +38,7 @@ export default function About() {
                         I combine TECHNOLOGY with CREATIVITY.
                         <br />
                         <br />
-                        As a developer, cybersecurity enthusiast, and informatics
+                        As a web developer, cybersecurity enthusiast, and Informatics
                         student, I enjoy solving problems, building things, and exploring technology.
                         <br />
                         <br />
@@ -57,7 +57,11 @@ export default function About() {
 
                     <p>
                         <strong>Diploma in Informatics</strong> <br />
+<<<<<<< HEAD
                         Tshwane University of Technology
+=======
+                        Tshwane University of Technology <br />
+>>>>>>> 27be86b54d032867f860199ac306bae45bbf184f
                     </p>
 
                     <p>
