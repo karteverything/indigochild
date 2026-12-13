@@ -57,11 +57,7 @@ export default function About() {
 
                     <p>
                         <strong>Diploma in Informatics</strong> <br />
-<<<<<<< HEAD
                         Tshwane University of Technology
-=======
-                        Tshwane University of Technology <br />
->>>>>>> 27be86b54d032867f860199ac306bae45bbf184f
                     </p>
 
                     <p>
