@@ -148,12 +148,12 @@ export default function Contact() {
 
                     <p>
                         <FaPhone />
-                        <span>+27753586562</span>
+                        <span>063 418 8597</span>
                     </p>
 
                     <p>
                         <FaMapMarkerAlt />
-                        <span>Pretoria, Gauteng</span>
+                        <span>Nkomazi, Mpumalanga</span>
                     </p>
 
                     <div className="social-icons">
