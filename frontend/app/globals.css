@@ -295,7 +295,7 @@ h1 {
 
 .bottom {
     height: auto;
-    background-color: #ccc;
+    background-color: #eee;
 }
 
 .column:hover {
@@ -307,7 +307,7 @@ h1 {
     text-align: center;
     background-color: transparent;
     box-shadow: none;
-    padding-bottom: 30px;
+    padding-bottom: 5px;
     margin-bottom: 1rem;
     border-bottom: 1px solid var(--border-color);
 }

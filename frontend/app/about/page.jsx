@@ -48,7 +48,7 @@ export default function About() {
 
                     <h2 className="section-title">About Kat</h2>
                     <small>
-                        <i>Sharing stories through technology and visual art.</i>
+                        Sharing stories through technology and visual art.
                     </small>
                 </div>
 
