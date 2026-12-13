@@ -31,15 +31,21 @@ export default function PersonalGrowth() {
 
             <tbody>
               <tr>
-                <td>C / C++</td>
-                <td>Memory management, pointers, data structures, core concepts</td>
-                <td>Strengthening low-level programming foundations</td>
+                <td>Search Engine Optimization (SEO)</td>
+                <td>Technical SEO, on-page optimization, indexing, and wesbite performance.</td>
+                <td>Improving website visibility, search rankings, and organic traffic.</td>
               </tr>
 
               <tr>
-                <td>JavaScript + React</td>
-                <td>Modern JavaScript, React fundamentals, state, components, and application architecture</td>
-                <td>Building more capable and maintainable frontend applications</td>
+                <td>Computer Troubleshooting</td>
+                <td>Hardware diagnostics, software issues, operating systems, and system maintainance.</td>
+                <td>Developing practical skills in diagnosing and resolving computer problems.</td>
+              </tr>
+
+              <tr>
+                <td>Cybersecurity</td>
+                <td>Network security, vulnerability assessment, system security, and security fundamentals.</td>
+                <td>Understanding security threats and develping skills to protect systems and networks.</td>
               </tr>
 
               <tr>
@@ -54,14 +60,12 @@ export default function PersonalGrowth() {
 
           <ol>
             <li>
-              <strong>[ karteverything ]</strong> <br />
-              A dynamic version of karteverything built with Next.js. Currently
-              working on the backend using FastAPI, with a focus on building a
-              scalable and maintainable architecture.
+              <strong>This project: karteverything</strong> <br />
+              Building a scalable and maintainable architecture.
             </li>
 
             <li>
-              <strong>[ windows-network-monitor ]</strong> <br />
+              <strong>windows-network-monitor</strong> <br />
               A lightweight Python tool that displays real-time upload and
               download speeds directly from the Windows taskbar. The network
               monitoring functionality is currently working, with CPU, RAM, and
@@ -69,7 +73,7 @@ export default function PersonalGrowth() {
             </li>
 
             <li>
-              <strong>[ sibitane-projects ]</strong> <br />
+              <strong>Sibitane Projects</strong> <br />
               A construction consulting website designed with a focus on
               professionalism, usability, and a clean presentation.
             </li>
