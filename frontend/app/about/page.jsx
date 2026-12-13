@@ -164,7 +164,7 @@ export default function About() {
                         <h2 className="section-title">Proof of Work</h2>
 
                         <small>
-                            <i>Projects I've built and brought to life.</i>
+                            Projects I have built and brought to life :
                         </small>
                     </div>
 
