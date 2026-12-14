@@ -408,6 +408,38 @@ ul {
     color: var(--text-main-light);
 }
 
+
+/* Education - Brighter blue */
+.about-section .education-card {
+    background: #d6e6fa;
+    border: 1px solid #b8d1f2;
+}
+
+/* Technical Skills - Brighter green */
+.about-section .skills-card {
+    background: #d5ebd9;
+    border: 1px solid #b5d9bd;
+}
+
+/* Certificates - Brighter warm amber */
+.about-section .certificates-card {
+    background: #f8e6c5;
+    border: 1px solid #edcf98;
+}
+
+/* Experience - Brighter lavender */
+.about-section .experience-card {
+    background: #e4dafa;
+    border: 1px solid #cdb9f0;
+}
+
+/* Card hover */
+.about-section .column.bottom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+
 /* =========================
    PROOF OF WORK
 ========================= */

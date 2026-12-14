@@ -52,7 +52,7 @@ export default function About() {
                     </small>
                 </div>
 
-                <div className="column bottom resume">
+                <div className="column bottom education-card">
                     <h3>Education</h3>
 
                     <p>
@@ -66,7 +66,7 @@ export default function About() {
                     </p>
                 </div>
 
-                <div className="column bottom">
+                <div className="column bottom skills-card">
                     <h3>Technical Skills</h3>
 
                     <ul>
@@ -79,7 +79,7 @@ export default function About() {
                     </ul>
                 </div>
 
-                <div className="column bottom resume">
+                <div className="column bottom certificates-card">
                     <h3>Certificates</h3>
 
                     <ul>
@@ -140,7 +140,7 @@ export default function About() {
                     </ul>
                 </div>
 
-                <div className="column bottom">
+                <div className="column bottom experience-card">
                     <h3>Experience</h3>
 
                     <p>
