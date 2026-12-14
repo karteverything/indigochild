@@ -70,12 +70,12 @@ export default function About() {
                     <h3>Technical Skills</h3>
 
                     <ul>
-                        <li>Programming Languages: HTML, CSS, JavaScript, Python.</li>
-                        <li>Web Development: React.js, FastAPI, REST API Development.</li>
-                        <li>Database Management: PostgreSQL, Supabase, Database Design, SQL.</li>
-                        <li>Systems Analysis & Design: Requirements Analysis, System Modelling, Software Design.</li>
-                        <li>Development Tools: Git, GitHub, VS Code, Linux.</li>
-                        <li>Cybersecurity & Networking: API Security, Vulnerability Assessment, Network Architecture, Risk Analysis.</li>
+                        <li><strong>Programming Languages:</strong> HTML, CSS, JavaScript, Python.</li>
+                        <li><strong>Web Development:</strong> React.js, FastAPI, REST API Development.</li>
+                        <li><strong>Database Management:</strong> PostgreSQL, Supabase, Database Design, SQL.</li>
+                        <li><strong>Systems Analysis & Design:</strong> Requirements Analysis, System Modelling, Software Design.</li>
+                        <li><strong>Development Tools:</strong> Git, GitHub, VS Code, Linux.</li>
+                        <li><strong>Cybersecurity & Networking:</strong> API Security, Vulnerability Assessment, Network Architecture, Risk Analysis.</li>
                     </ul>
                 </div>
 
