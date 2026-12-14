@@ -56,12 +56,14 @@ export default function About() {
                     <h3>Education</h3>
 
                     <p>
-                        <strong>Diploma in Informatics</strong> <br />
-                        Tshwane University of Technology
+                        <strong>Tshwane University of Technology</strong> <br />
+                        2023 - Present <br />
+                        Diploma in Informatics
                     </p>
 
                     <p>
-                        <strong>National Senior Certificate</strong> - 2018 <br />
+                        <strong>National Senior Certificate</strong> <br />
+                        Class of 2018 <br />
                         DD Mabuza Comprehensive High School
                     </p>
                 </div>
